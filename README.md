@@ -1,59 +1,107 @@
 # @moeinmnia/icon
 
-Vuesax / Iconsax icons as tree-shakable React components — **6 styles**, generated straight from the
-[Figma file](https://www.figma.com/design/5doQbW4A5yDtgZdC6F7ntW) (no hand-copied paths).
+A **tree-shakable React icon library** with 6 styles — `linear` · `bold` · `outline` · `twotone` · `bulk` · `broken` — synced from a single Figma source and shipped as zero-dependency SVG components.
 
 ```tsx
 import { Heart, Camera } from '@moeinmnia/icon/bold';
 import { Heart as HeartLinear } from '@moeinmnia/icon/linear';
 
-<Heart />                                  // 24px, inherits text colour
+<Heart />                            // 24px, inherits currentColor
 <Heart size={32} className="text-red-500" />
-<Camera strokeWidth={2} />                 // linear / twotone / broken only
-<Heart title="Like" />                     // role="img" + <title>; otherwise aria-hidden
-<ArrowLeft mirror />                       // flips horizontally for RTL layouts
+<Camera strokeWidth={2} />         // stroke-based styles only
+<Heart title="Like" />               // role="img" + <title>; otherwise aria-hidden
+<ArrowLeft mirror />                 // flips horizontally for RTL layouts
 ```
 
-Styles: `linear` · `bold` · `outline` · `twotone` · `bulk` · `broken` — one entry point each, so you only ship what you import.
-Colour comes from `currentColor` (CSS / Tailwind `text-*`, or the `color` prop). Works in React Server Components (no hooks, no `"use client"`).
+## Features
 
-## Copy icons into your project (shadcn-style)
+- **6 styles, one entry point each** — import only what you use; bundlers tree-shake the rest
+- **`currentColor` by default** — works with CSS, Tailwind `text-*`, or the `color` prop
+- **RSC-compatible** — no hooks, no `"use client"` directive needed
+- **Type-safe** — full TypeScript declarations, PascalCase exports
+- **shadcn-style CLI** — copy just the icons you need into your own codebase and drop the dependency entirely
+
+## Installation
 
 ```bash
-npx @moeinmnia/icon add heart camera --style=bold --out=src/components/icons
+npm install @moeinmnia/icon
+```
+
+## Usage
+
+Every style has its own subpath export:
+
+```tsx
+import { Wallet } from "@moeinmnia/icon/linear";
+import { Wallet } from "@moeinmnia/icon/bold";
+import { Wallet } from "@moeinmnia/icon/outline";
+import { Wallet } from "@moeinmnia/icon/twotone";
+import { Wallet } from "@moeinmnia/icon/bulk";
+import { Wallet } from "@moeinmnia/icon/broken";
+```
+
+### Component props
+
+| Prop          | Type               | Default        | Notes                          |
+| ------------- | ------------------ | -------------- | ------------------------------ |
+| `size`        | `number \| string` | `24`           | width & height                 |
+| `color`       | `string`           | `currentColor` |                                |
+| `strokeWidth` | `number`           | —              | linear / twotone / broken only |
+| `mirror`      | `boolean`          | `false`        | horizontal flip for RTL        |
+| `title`       | `string`           | —              | adds `role="img"` + `<title>`  |
+| `...svgProps` | —                  | —              | any other SVG attribute        |
+
+### CLI (shadcn-style)
+
+```bash
 npx @moeinmnia/icon search wallet
 npx @moeinmnia/icon list --style=bulk --category=Money
+npx @moeinmnia/icon add heart camera --style=bold --out=src/components/icons
 ```
 
-You get plain `.ts` files + one tiny `icon-base.ts`; no runtime dependency on this package.
+`add` copies plain `.ts` files plus one tiny `icon-base.ts` into your project — **zero runtime dependency** on this package:
 
-## How icons are stored (why every icon looks different now)
+```tsx
+import { Heart } from "./components/icons/bold";
+```
 
-Each path keeps its **own** opacity / paint mode, so `bulk` and `twotone` keep their 0.4 layer, `bold`/`outline` are fills and
-`linear`/`broken` are strokes:
+## How icons are stored
+
+Each path keeps its **own opacity / paint mode**, so `bulk` and `twotone` keep their 0.4 layer, `bold`/`outline` are fills and `linear`/`broken` are strokes:
 
 ```ts
-export const Camera = icon('Camera', 'bulk', [['M6.76 22H17.24…', 0.4], ['M13.5 8.75H10.5…'], ['M12 18.13…']]);
+export const Camera = icon("Camera", "bulk", [
+  ["M6.76 22H17.24…", 0.4],
+  ["M13.5 8.75H10.5…"],
+]);
 ```
 
-Odd-sized artwork (20×20, 16×20) is centred on the 24-grid, never stretched. Artwork that can't be expressed as plain paths
-(gradients, masks, transforms, other colours) falls back to raw markup instead of being dropped — see `data/generate-report.json`.
+Odd-sized artwork is centred on the 24-grid, never stretched. Artwork that can't be expressed as plain paths (gradients, masks, transforms) falls back to raw markup instead of being dropped — see `data/generate-report.json`.
 
-## Updating from Figma
+## Syncing from Figma
 
 ```bash
-export FIGMA_TOKEN=figd_xxx      # Figma → Settings → Security → Personal access tokens → "File content: Read"
+export FIGMA_TOKEN=figd_xxx      # Figma → Settings → Security → Personal access tokens
+export FIGMA_FILE=<your-file-key>  # optional; falls back to the built-in default
 npm run sync                     # downloads data/<style>/<slug>.svg for every icon (cached per file version)
 npm run build                    # generate + bundle
-npm test && npm run verify       # unit tests + pixel-compare every icon against its Figma export
+npm test && npm run verify       # unit tests + pixel-compare against Figma exports
 ```
 
-* `npm run sync -- --style=bold` syncs one style, `--force` ignores the cache.
-* Names: `vuesax/linear/ethereum-(eth)` → `ethereum-eth` → `EthereumEth`; digit-leading names get an `Icon` prefix (`Icon3dCubeScan`).
-* The file contains many *different* icons sharing one name (e.g. 4× `arrow-left`). They are numbered `arrow-left`, `arrow-left-2`, … in
-  reading order (frame → y → x); byte-identical duplicates are collapsed. **Numbering is per style** — `-2` in Bold is not guaranteed to be the
-  same drawing as `-2` in Linear. Check `data/sync-report.json` → `renamed`.
+- Component names may use an optional `<prefix>/<style>/` scheme (e.g. `icons/linear/heart`) or plain names — both are handled.
+- Duplicate names are numbered `arrow-left`, `arrow-left-2`, … in reading order; byte-identical duplicates are collapsed.
+- **Numbering is per style** — check `data/sync-report.json` → `renamed`.
+
+## Scripts
+
+| Command            | What it does                                                  |
+| ------------------ | ------------------------------------------------------------- |
+| `npm run sync`     | Pull icon SVGs from the Figma file into `data/`               |
+| `npm run generate` | Regenerate `src/<style>.ts` + `src/catalog.json` from `data/` |
+| `npm run build`    | Full build: generate + bundle + copy catalog                  |
+| `npm test`         | Unit tests (naming, Figma parsing, runtime, SVG)              |
+| `npm run verify`   | Pixel-compare every icon against its Figma export             |
 
 ## License
 
-Code: MIT. The artwork comes from the community Figma file linked above — keep its attribution and check its licence before publishing.
+MIT © [moeinmnia](https://github.com/moeinmnia)
