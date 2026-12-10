@@ -1,0 +1,76 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { normalizeSvg, roundPath } from '../scripts/lib/svg.mjs';
+
+const wrap = (inner, attrs = 'width="24" height="24" viewBox="0 0 24 24"') =>
+  `<svg ${attrs} fill="none" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+const S = 'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"';
+
+test('real linear icon: plain stroked path, no per-path extras', () => {
+  const r = normalizeSvg(readFileSync('data/linear/heart.svg', 'utf8'), 'linear');
+  assert.equal(r.ok, true);
+  assert.equal(r.nodes.length, 1);
+  assert.equal(r.nodes[0].length, 1);
+});
+
+test('real bulk icon keeps the 0.4 opacity layer', () => {
+  const r = normalizeSvg(readFileSync('data/bulk/heart.svg', 'utf8'), 'bulk');
+  assert.deepEqual(r.nodes.map((n) => n[1]), [undefined, 0.4]);
+});
+
+test('real twotone icon keeps per-path opacity', () => {
+  const r = normalizeSvg(readFileSync('data/twotone/camera.svg', 'utf8'), 'twotone');
+  assert.deepEqual(r.nodes.map((n) => n[1]), [undefined, 0.4, 0.4]);
+});
+
+test('a fill path inside a stroke style is flagged, not silently stroked', () => {
+  const r = normalizeSvg(wrap(`<path d="M1 1H5" ${S}/><path d="M2 2H4V4Z" fill="#292D32"/>`), 'linear');
+  assert.equal(r.nodes[0].length, 1);
+  assert.deepEqual(r.nodes[1][2], { m: 'f' });
+});
+
+test('stroke width / cap overrides are kept per path', () => {
+  const r = normalizeSvg(wrap(`<path d="M1 1H5" stroke="#292D32" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round"/>`), 'linear');
+  assert.deepEqual(r.nodes[0][2], { w: 2, c: 'butt' });
+});
+
+test('shapes become paths; evenodd is preserved', () => {
+  const r = normalizeSvg(wrap(`<circle cx="12" cy="12" r="5" fill="#292D32" fill-rule="evenodd"/>`), 'bold');
+  assert.match(r.nodes[0][0], /^M7 12A5 5/);
+  assert.deepEqual(r.nodes[0][2], { r: 1 });
+});
+
+test('non-24 artwork is centred on a 24 grid, not scaled', () => {
+  const r = normalizeSvg(wrap(`<path d="M1 1H5" ${S}/>`, 'width="20" height="20" viewBox="0 0 20 20"'), 'linear');
+  assert.deepEqual(r.vb, [-2, -2, 24]);
+  const m = normalizeSvg(wrap(`<path d="M1 1H5" ${S}/>`, 'width="16" height="20" viewBox="0 0 16 20"'), 'linear');
+  assert.deepEqual(m.vb, [-4, -2, 24]);
+});
+
+test('harmless full-canvas clipPath is ignored', () => {
+  const r = normalizeSvg(
+    wrap(`<g clip-path="url(#c)"><path d="M1 1H5" ${S}/></g><defs><clipPath id="c"><rect width="24" height="24" fill="white"/></clipPath></defs>`),
+    'linear',
+  );
+  assert.equal(r.ok, true);
+});
+
+test('anything unsafe falls back to raw instead of being dropped', () => {
+  for (const inner of [
+    `<path d="M1 1H5" ${S} transform="rotate(5)"/>`,
+    `<path d="M1 1H5" fill="url(#g)"/><defs><linearGradient id="g"/></defs>`,
+    `<path d="M1 1H5" fill="#ffffff"/>`,
+    `<mask id="m"><rect/></mask><path d="M1 1H5" fill="#292D32"/>`,
+  ]) {
+    const r = normalizeSvg(wrap(inner), 'bold');
+    assert.equal(r.ok, false, inner);
+    assert.ok(r.raw.length > 0);
+    assert.ok(!/292d32/i.test(r.raw), 'ink colour must become currentColor');
+  }
+});
+
+test('roundPath strips float noise but never touches arc commands', () => {
+  assert.equal(roundPath('M8.68998 2.00001L1.5 2'), 'M8.69 2L1.5 2');
+  assert.equal(roundPath('M1 1a1.00001 1 0 011 1'), 'M1 1a1.00001 1 0 011 1');
+});

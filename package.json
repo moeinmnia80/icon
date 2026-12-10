@@ -1,0 +1,45 @@
+{
+  "name": "@moeinmnia/icon",
+  "version": "2.0.0",
+  "description": "Vuesax / Iconsax icon set as tree-shakable React components (6 styles), generated straight from Figma.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "engines": { "node": ">=18.17" },
+  "bin": { "moeinmnia-icon": "./bin/cli.mjs" },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs" },
+    "./linear": { "types": "./dist/linear.d.ts", "import": "./dist/linear.js", "require": "./dist/linear.cjs" },
+    "./bold": { "types": "./dist/bold.d.ts", "import": "./dist/bold.js", "require": "./dist/bold.cjs" },
+    "./outline": { "types": "./dist/outline.d.ts", "import": "./dist/outline.js", "require": "./dist/outline.cjs" },
+    "./twotone": { "types": "./dist/twotone.d.ts", "import": "./dist/twotone.js", "require": "./dist/twotone.cjs" },
+    "./bulk": { "types": "./dist/bulk.d.ts", "import": "./dist/bulk.js", "require": "./dist/bulk.cjs" },
+    "./broken": { "types": "./dist/broken.d.ts", "import": "./dist/broken.js", "require": "./dist/broken.cjs" },
+    "./catalog.json": "./dist/catalog.json",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "bin", "src/runtime.ts", "README.md"],
+  "scripts": {
+    "sync": "node scripts/figma-sync.mjs",
+    "generate": "node scripts/generate.mjs",
+    "build": "npm run generate && tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.mjs\"",
+    "verify": "node scripts/verify-visual.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "peerDependencies": { "react": ">=18.2.0" },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": ["icons", "react", "svg", "vuesax", "iconsax", "figma", "tree-shakable", "typescript"]
+}
