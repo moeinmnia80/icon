@@ -89,24 +89,62 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export function createClient({ token, fetchImpl = globalThis.fetch, log = () => {}, maxRetries = 6 }) {
   async function request(url, { json = true } = {}) {
     for (let attempt = 0; ; attempt++) {
-      const res = await fetchImpl(url, { headers: url.startsWith(API) ? { 'X-Figma-Token': token } : {} });
-      if (res.ok) return json ? res.json() : res.text();
+      let res;
+      try {
+        res = await fetchImpl(url, {
+          headers: url.startsWith(API) ? { 'X-Figma-Token': token } : {},
+          signal: AbortSignal.timeout(180_000),
+        });
+        // the body is read INSIDE the try: undici throws "terminated" while streaming a big response
+        if (res.ok) return json ? await res.json() : await res.text();
+      } catch (e) {
+        const why = e?.cause?.code ?? e?.name ?? 'network error';
+        if (attempt >= maxRetries) throw new Error(`${e.message} (${why}) for ${url.slice(0, 120)} — check your connection / VPN and re-run, finished files are cached.`);
+        const wait = Math.min(2 ** attempt * 1000, 30000);
+        log(`  ${e.message} (${why}) — retrying in ${Math.round(wait / 1000)}s [${attempt + 1}/${maxRetries}]`);
+        await sleep(wait);
+        continue;
+      }
       if (res.status === 403) throw new Error('Figma said 403 — token is invalid/expired or lacks the "File content: Read" scope.');
       if (res.status === 404) throw new Error('Figma said 404 — wrong file key, or the token can’t see this file (open it once in your account / "Duplicate to drafts").');
       const retryable = res.status === 429 || res.status >= 500;
       if (!retryable || attempt >= maxRetries) throw new Error(`HTTP ${res.status} for ${url.slice(0, 120)}`);
-      const wait = Number(res.headers?.get?.('retry-after')) * 1000 || Math.min(2 ** attempt * 1000, 30000);
+      const retryAfter = Number(res.headers?.get?.('retry-after'));
+      // A multi-day Retry-After means the monthly quota of a Starter / View-Collab seat is used up (Tier 1 = ~6 requests per month).
+      // Waiting would look like a hang, so stop and explain.
+      if (res.status === 429 && retryAfter > 300) {
+        const h = (n) => res.headers?.get?.(n) ?? 'unknown';
+        const days = (retryAfter / 86400).toFixed(1);
+        throw new Error(
+          `Figma rate limit: Retry-After is ${retryAfter}s (~${days} days). plan-tier=${h('x-figma-plan-tier')}, limit-type=${h('x-figma-rate-limit-type')}.\n` +
+            '  Tier-1 endpoints (file / nodes / images) allow only ~6 requests per MONTH for files in a Starter plan or with a View/Collab seat.\n' +
+            '  Re-running will not help. Use a file inside a paid plan with a Full/Dev seat, or import SVGs without the REST API.',
+        );
+      }
+      const wait = retryAfter * 1000 || Math.min(2 ** attempt * 1000, 30000);
       log(`  ${res.status} — retrying in ${Math.round(wait / 1000)}s`);
       await sleep(wait);
     }
   }
   return {
     getFileMeta: (key) => request(`${API}/files/${key}?depth=1`),
-    async getPage(key, pageId) {
-      const data = await request(`${API}/files/${key}/nodes?ids=${encodeURIComponent(pageId)}&depth=5`);
-      const doc = data.nodes?.[pageId]?.document;
-      if (!doc) throw new Error(`page ${pageId} not returned by Figma`);
-      return doc;
+    // The community file has ~1000 icons per page: one `depth=5` call for the whole page is tens of MB and
+    // the connection dies mid-download ("terminated"). So: list the frames (tiny), then fetch each frame alone.
+    async getPage(key, pageId, { onProgress = () => {} } = {}) {
+      const shallow = await request(`${API}/files/${key}/nodes?ids=${encodeURIComponent(pageId)}&depth=1`);
+      const page = shallow.nodes?.[pageId]?.document;
+      if (!page) throw new Error(`page ${pageId} not returned by Figma`);
+      const stubs = page.children ?? [];
+      const frames = new Array(stubs.length);
+      let done = 0;
+      await pool(stubs, 3, async (stub, i) => {
+        if (stub.id) {
+          const data = await request(`${API}/files/${key}/nodes?ids=${encodeURIComponent(stub.id)}&depth=4`);
+          frames[i] = data.nodes?.[stub.id]?.document ?? stub;
+        } else frames[i] = stub;
+        onProgress(++done, stubs.length);
+      });
+      return { ...page, children: frames };
     },
     async getSvgUrls(key, ids) {
       const q = `ids=${ids.map(encodeURIComponent).join(',')}&format=svg&svg_include_id=false&svg_simplify_stroke=true`;

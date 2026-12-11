@@ -41,7 +41,10 @@ export async function sync({
   for (const page of pages) {
     const { style } = page;
     log(`\n[${style}] reading page "${page.name}"`);
-    const { found, warnings } = collectComponents(await api.getPage(fileKey, page.id), style);
+    const { found, warnings } = collectComponents(
+      await api.getPage(fileKey, page.id, { onProgress: (d, n) => (d % 10 === 0 || d === n) && log(`  frames ${d}/${n}`) }),
+      style,
+    );
     summary.warnings.push(...warnings);
 
     const dir = join(root, 'data', style);

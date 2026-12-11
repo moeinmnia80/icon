@@ -1,5 +1,5 @@
 import { defineConfig } from 'tsup';
-import { copyFileSync } from 'node:fs';
+import { copyFileSync, cpSync } from 'node:fs';
 
 export default defineConfig({
   entry: {
@@ -21,5 +21,6 @@ export default defineConfig({
   target: 'es2020',
   onSuccess: async () => {
     copyFileSync('src/catalog.json', 'dist/catalog.json');
+    cpSync('src/data', 'dist/data', { recursive: true }); // icon data for the CLI
   },
 });

@@ -28,6 +28,10 @@ for (const style of [
   "bulk",
   "broken",
 ]) {
+  if (!existsSync(join(root, `dist/data/${style}.json`))) {
+    console.error(`\u2716 publish blocked — missing dist/data/${style}.json (the CLI reads icon data from it)`);
+    process.exit(1);
+  }
   for (const ext of ["js", "cjs", "d.ts"]) {
     const f = `dist/${style}.${ext}`;
     if (!existsSync(join(root, f))) {

@@ -11,6 +11,9 @@ const manifestPath = join(root, 'data/manifest.json');
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : { styles: {} };
 
 const catalog = { version: 1, styles: {} };
+// per style, slug -> what the CLI needs to write an icon. The CLI reads these instead of importing the React
+// bundles, so `npx @moeinmnia/icon add` works without React installed and never executes package code.
+const data = {};
 const report = { generated: {}, raw: [], skipped: [] };
 
 for (const style of STYLES) {
@@ -23,6 +26,7 @@ for (const style of STYLES) {
     '',
   ];
   catalog.styles[style] = [];
+  data[style] = {};
 
   for (const file of files) {
     const slug = file.slice(0, -4);
@@ -38,6 +42,7 @@ for (const style of STYLES) {
       continue;
     }
     const vb = res.vb ? `, ${JSON.stringify(res.vb)}` : '';
+    data[style][slug] = { name, nodes: res.ok ? res.nodes : res.raw, ...(res.vb ? { viewBox: res.vb } : {}) };
     if (res.ok) {
       lines.push(`export const ${name} = /*#__PURE__*/ icon(${JSON.stringify(name)}, ${JSON.stringify(style)}, ${JSON.stringify(res.nodes)}${vb});`);
     } else {
@@ -54,6 +59,8 @@ for (const style of STYLES) {
 
 mkdirSync(join(root, 'src'), { recursive: true });
 writeFileSync(join(root, 'src/catalog.json'), JSON.stringify(catalog));
+mkdirSync(join(root, 'src/data'), { recursive: true });
+for (const [style, icons] of Object.entries(data)) writeFileSync(join(root, 'src/data', `${style}.json`), JSON.stringify(icons));
 writeFileSync(join(root, 'data/generate-report.json'), JSON.stringify(report, null, 2) + '\n');
 
 const total = Object.values(report.generated).reduce((a, b) => a + b, 0);

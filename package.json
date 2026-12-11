@@ -1,6 +1,6 @@
 {
   "name": "@moeinmnia/icon",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "A tree-shakable React icon library with 6 hand-tuned styles (linear, bold, outline, twotone, bulk, broken), synced from Figma. Includes a CLI to copy only the icons you use straight into your codebase.",
   "license": "MIT",
   "type": "module",
@@ -63,12 +63,11 @@
   "scripts": {
     "sync": "node scripts/figma-sync.mjs",
     "generate": "node scripts/generate.mjs",
-    "build": "npm run generate && tsup && npm run copy:catalog",
+    "build": "npm run generate && tsup",
     "typecheck": "tsc --noEmit",
     "test": "node --test \"test/*.test.mjs\"",
     "verify": "node scripts/verify-visual.mjs",
     "preview": "node scripts/preview.mjs",
-    "copy:catalog": "node -e \"require('node:fs').copyFileSync('src/catalog.json','dist/catalog.json')\"",
     "prepublishOnly": "npm run build && node scripts/check-dist.mjs"
   },
   "peerDependencies": {

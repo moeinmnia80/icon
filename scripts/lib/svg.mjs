@@ -57,6 +57,48 @@ export function serialize(node) {
   return `<${node.tag}${attrs}>${node.children.map(serialize).join('')}</${node.tag}>`;
 }
 
+// ---------------------------------------------------------------- raw markup safety
+//
+// Artwork that cannot be written as plain paths is kept as raw markup and rendered with dangerouslySetInnerHTML
+// in every app that installs the package. The source is a Figma file, i.e. someone else's input, so the markup
+// is checked against an allow-list on its way out of the generator. It fails CLOSED: anything unknown is an
+// error (the icon is skipped and listed in data/generate-report.json), never silently stripped, so a bad icon
+// can neither ship nor change shape without anyone noticing.
+
+export class UnsafeSvg extends Error {}
+
+const RAW_TAGS = new Set([
+  'g', 'path', 'circle', 'ellipse', 'rect', 'line', 'polyline', 'polygon',
+  'defs', 'clipPath', 'mask', 'linearGradient', 'radialGradient', 'stop',
+]);
+const RAW_ATTRS = new Set([
+  'id', 'd', 'cx', 'cy', 'r', 'rx', 'ry', 'x', 'y', 'x1', 'y1', 'x2', 'y2', 'fx', 'fy', 'width', 'height', 'points',
+  'transform', 'fill', 'fill-opacity', 'fill-rule', 'clip-rule', 'stroke', 'stroke-width', 'stroke-linecap',
+  'stroke-linejoin', 'stroke-miterlimit', 'stroke-opacity', 'stroke-dasharray', 'stroke-dashoffset', 'opacity',
+  'clip-path', 'mask', 'offset', 'stop-color', 'stop-opacity', 'gradientUnits', 'gradientTransform', 'clipPathUnits',
+  'maskUnits', 'maskContentUnits', 'spreadMethod',
+]);
+/** the only functional notation allowed in a value: a reference to an element of the same icon */
+const LOCAL_URL = /^url\(#[\w-]+\)$/;
+const SAFE_VALUE = /^[^<>&"'`\u0000-\u001f]*$/;
+
+function checkRaw(node) {
+  if (!RAW_TAGS.has(node.tag)) throw new UnsafeSvg(`<${node.tag}> is not allowed in raw markup`);
+  for (const [k, v] of Object.entries(node.attrs)) {
+    if (!RAW_ATTRS.has(k)) throw new UnsafeSvg(`attribute "${k}" is not allowed in raw markup`);
+    if (!SAFE_VALUE.test(v)) throw new UnsafeSvg(`unsafe characters in ${k}`);
+    if (/url\s*\(/i.test(v) && !LOCAL_URL.test(v.trim())) throw new UnsafeSvg(`external reference in ${k}`);
+    if (/javascript:|data:/i.test(v)) throw new UnsafeSvg(`script or data URL in ${k}`);
+  }
+  node.children.forEach(checkRaw);
+}
+
+/** serialize(), after the allow-list check */
+export function serializeSafe(node) {
+  checkRaw(node);
+  return serialize(node);
+}
+
 // ---------------------------------------------------------------- numbers & paths
 
 const NUM_RE = /-?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?/gi;
@@ -271,7 +313,7 @@ export function normalizeSvg(text, style) {
     if (!(e instanceof Unsupported)) throw e;
     // Last-resort: keep the artwork exactly as exported, only swapping the ink colour.
     const raw = svg.children
-      .map(serialize)
+      .map(serializeSafe)
       .join('')
       .replace(/#292d32/gi, 'currentColor');
     return { ok: false, reason: e.message, vb, raw };

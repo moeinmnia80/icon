@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { normalizeSvg, roundPath } from '../scripts/lib/svg.mjs';
+import { normalizeSvg, roundPath, UnsafeSvg } from '../scripts/lib/svg.mjs';
 
 const wrap = (inner, attrs = 'width="24" height="24" viewBox="0 0 24 24"') =>
   `<svg ${attrs} fill="none" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
@@ -74,3 +74,26 @@ test('roundPath strips float noise but never touches arc commands', () => {
   assert.equal(roundPath('M8.68998 2.00001L1.5 2'), 'M8.69 2L1.5 2');
   assert.equal(roundPath('M1 1a1.00001 1 0 011 1'), 'M1 1a1.00001 1 0 011 1');
 });
+
+// ---- raw fallback: the markup ends up in dangerouslySetInnerHTML in every consumer, so it is allow-listed
+const RAW = 'stroke="#292D32" stroke-linejoin="miter" stroke-miterlimit="7"'; // custom miterlimit forces the raw fallback
+
+test('raw fallback keeps harmless artwork and swaps the ink colour', () => {
+  const r = normalizeSvg(wrap(`<path d="M1 1H5" ${RAW}/>`), 'linear');
+  assert.equal(r.ok, false);
+  assert.match(r.raw, /<path d="M1 1H5"/);
+  assert.match(r.raw, /stroke="currentColor"/);
+});
+
+for (const [name, inner] of [
+  ['a <script> element', `<path d="M1 1H5" ${RAW}/><script>alert(1)</script>`],
+  ['an event handler', `<path d="M1 1H5" ${RAW} onload="alert(1)"/>`],
+  ['a javascript: link', `<a href="javascript:alert(1)"><path d="M1 1H5" ${RAW}/></a>`],
+  ['<foreignObject>', `<path d="M1 1H5" ${RAW}/><foreignObject><div/></foreignObject>`],
+  ['an external url()', `<path d="M1 1H5" ${RAW} fill="url(https://evil.example/x)"/>`],
+  ['markup smuggled in a value', `<path d="M1 1H5" ${RAW} id="a&gt;&lt;script"/>`],
+]) {
+  test(`raw fallback rejects ${name}`, () => {
+    assert.throws(() => normalizeSvg(wrap(inner), 'linear'), UnsafeSvg);
+  });
+}

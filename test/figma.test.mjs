@@ -9,7 +9,7 @@ import { sync } from '../scripts/figma-sync.mjs';
 const comp = (id, name, x = 0, y = 0, w = 24, h = 24) => ({ id, type: 'COMPONENT', name, absoluteBoundingBox: { x, y, width: w, height: h }, children: [{ type: 'GROUP' }] });
 const page = {
   children: [
-    { type: 'FRAME', name: 'Arrow', children: [
+    { id: 'f1', type: 'FRAME', name: 'Arrow', children: [
       { type: 'FRAME', name: 'Styles', children: [] },
       comp('1:1', 'vuesax/linear/arrow-left', 684, 188),
       comp('1:2', 'vuesax/linear/arrow-left', 364, 252),
@@ -18,8 +18,8 @@ const page = {
       comp('1:5', 'vuesax/linear/mobile', 0, 0, 16, 20),
       { type: 'FRAME', name: 'nested', children: [comp('1:6', 'vuesax/linear/deep', 5, 5)] },
     ] },
-    { type: 'COMPONENT', name: 'Component', id: '9:9', absoluteBoundingBox: { x: 0, y: 0, width: 24, height: 24 } },
-    { type: 'FRAME', name: 'Big layout', children: [comp('2:1', 'vuesax/linear/huge', 0, 0, 400, 300)] },
+    { type: 'COMPONENT', name: 'Component', id: 'f2', absoluteBoundingBox: { x: 0, y: 0, width: 24, height: 24 } },
+    { id: 'f3', type: 'FRAME', name: 'Big layout', children: [comp('2:1', 'vuesax/linear/huge', 0, 0, 400, 300)] },
   ],
 };
 
@@ -57,7 +57,11 @@ test('sync(): end-to-end against a mocked Figma API', async () => {
     calls.push(url);
     const ok = (body) => ({ ok: true, status: 200, json: async () => body, text: async () => body });
     if (url.includes('?depth=1')) return ok({ name: 'Vuesax', version: 'v1', lastModified: 'x', document: { children: [{ id: '0:1', name: 'Cover' }, { id: '0:2', name: 'Linear' }] } });
-    if (url.includes('/nodes?')) return ok({ nodes: { '0:2': { document: page } } });
+    if (url.includes('/nodes?')) {
+      const id = decodeURIComponent(url.split('ids=')[1].split('&')[0]);
+      if (id === '0:2') return ok({ nodes: { '0:2': { document: { ...page, children: page.children.map(({ id, type, name }) => ({ id, type, name })) } } } });
+      return ok({ nodes: { [id]: { document: page.children.find((f) => f.id === id) } } });
+    }
     if (url.includes('/images/')) {
       const ids = decodeURIComponent(url.split('ids=')[1].split('&')[0]).split(',');
       return ok({ err: null, images: Object.fromEntries(ids.map((i) => [i, `https://s3.test/${i}`])) });
@@ -76,4 +80,24 @@ test('sync(): end-to-end against a mocked Figma API', async () => {
   await sync({ token: 't', styles: ['linear'], root, fetchImpl, log: () => {} });
   assert.equal(calls.filter((u) => u.includes('/images/')).length, before);
   assert.ok(existsSync(join(root, '.figma-cache')));
+});
+
+test('client retries when the connection is cut mid-download ("terminated")', async () => {
+  const { createClient } = await import('../scripts/lib/figma.mjs');
+  let n = 0;
+  const fetchImpl = async () => {
+    if (n++ === 0) throw new TypeError('terminated');
+    return { ok: true, status: 200, json: async () => ({ name: 'x', version: '1' }) };
+  };
+  const api = createClient({ token: 't', fetchImpl, log: () => {} });
+  assert.equal((await api.getFileMeta('k')).version, '1');
+  assert.equal(n, 2);
+});
+
+test('a multi-day 429 fails fast with an explanation instead of sleeping for days', async () => {
+  const { createClient } = await import('../scripts/lib/figma.mjs');
+  const headers = new Map([['retry-after', '399462'], ['x-figma-plan-tier', 'starter'], ['x-figma-rate-limit-type', 'low']]);
+  const fetchImpl = async () => ({ ok: false, status: 429, headers: { get: (k) => headers.get(k) } });
+  const api = createClient({ token: 't', fetchImpl, log: () => {} });
+  await assert.rejects(() => api.getFileMeta('k'), /Figma rate limit.*4\.6 days/s);
 });
