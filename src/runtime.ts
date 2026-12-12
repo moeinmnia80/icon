@@ -30,6 +30,8 @@ export interface PathExtra {
   c?: 'butt' | 'round' | 'square';
   /** stroke linejoin */
   j?: 'miter' | 'round' | 'bevel';
+  /** stroke miterlimit (only meaningful with a miter join) */
+  l?: number;
   /** fill-rule evenodd */
   r?: 1;
 }
@@ -77,6 +79,7 @@ function pathProps(
     if (!rootIsStroke || extra.w !== undefined) props.strokeWidth = extra.w ?? strokeWidth;
     if (!rootIsStroke || extra.c) props.strokeLinecap = extra.c ?? 'round';
     if (!rootIsStroke || extra.j) props.strokeLinejoin = extra.j ?? 'round';
+    if (extra.l !== undefined) props.strokeMiterlimit = extra.l;
   }
   if (extra.r) props.fillRule = 'evenodd';
   return props;
@@ -90,7 +93,8 @@ export function icon(
   viewBox?: ViewBox,
 ): IconComponent {
   const rootIsStroke = STROKE_STYLES.has(style);
-  const vb = viewBox ? viewBox.join(' ') : '0 0 24 24';
+  // ViewBox is [x, y, size] of a square canvas -> an SVG viewBox needs all four numbers
+  const vb = viewBox ? `${viewBox[0]} ${viewBox[1]} ${viewBox[2]} ${viewBox[2]}` : '0 0 24 24';
 
   const Component = forwardRef<SVGSVGElement, IconProps>(function Icon(
     { size = 24, strokeWidth = DEFAULT_STROKE_WIDTH, title, mirror, style: css, ...rest },

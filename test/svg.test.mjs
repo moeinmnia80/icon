@@ -14,14 +14,22 @@ test('real linear icon: plain stroked path, no per-path extras', () => {
   assert.equal(r.nodes[0].length, 1);
 });
 
-test('real bulk icon keeps the 0.4 opacity layer', () => {
-  const r = normalizeSvg(readFileSync('data/bulk/heart.svg', 'utf8'), 'bulk');
-  assert.deepEqual(r.nodes.map((n) => n[1]), [undefined, 0.4]);
+test('bulk-style artwork keeps its 0.4 opacity layer', () => {
+  const r = normalizeSvg(wrap('<path opacity="0.4" d="M1 1H5V5Z" fill="#292D32"/><path d="M2 2H4V4Z" fill="#292D32"/>'), 'bulk');
+  assert.deepEqual(r.nodes.map((n) => n[1]), [0.4, undefined]);
 });
 
-test('real twotone icon keeps per-path opacity', () => {
-  const r = normalizeSvg(readFileSync('data/twotone/camera.svg', 'utf8'), 'twotone');
-  assert.deepEqual(r.nodes.map((n) => n[1]), [undefined, 0.4, 0.4]);
+test('custom miterlimit is kept as a per-path extra (no raw fallback)', () => {
+  const r = normalizeSvg(wrap('<path d="M1 1H5" stroke="#17191C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="10"/>'), 'linear');
+  assert.equal(r.ok, true);
+  assert.deepEqual(r.nodes[0][2], { j: 'miter', l: 10 });
+});
+
+test('brand / UI ink colours all become currentColor', () => {
+  for (const c of ['#292D32', '#17191C', '#51526C']) {
+    const r = normalizeSvg(wrap(`<path d="M1 1H5" stroke="${c}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`), 'linear');
+    assert.equal(r.ok, true, c);
+  }
 });
 
 test('a fill path inside a stroke style is flagged, not silently stroked', () => {
@@ -41,11 +49,11 @@ test('shapes become paths; evenodd is preserved', () => {
   assert.deepEqual(r.nodes[0][2], { r: 1 });
 });
 
-test('non-24 artwork is centred on a 24 grid, not scaled', () => {
+test('square non-24 artwork keeps its own grid; non-square is centred on a square canvas', () => {
   const r = normalizeSvg(wrap(`<path d="M1 1H5" ${S}/>`, 'width="20" height="20" viewBox="0 0 20 20"'), 'linear');
-  assert.deepEqual(r.vb, [-2, -2, 24]);
+  assert.deepEqual(r.vb, [0, 0, 20]);
   const m = normalizeSvg(wrap(`<path d="M1 1H5" ${S}/>`, 'width="16" height="20" viewBox="0 0 16 20"'), 'linear');
-  assert.deepEqual(m.vb, [-4, -2, 24]);
+  assert.deepEqual(m.vb, [-2, 0, 20]);
 });
 
 test('harmless full-canvas clipPath is ignored', () => {
@@ -76,7 +84,7 @@ test('roundPath strips float noise but never touches arc commands', () => {
 });
 
 // ---- raw fallback: the markup ends up in dangerouslySetInnerHTML in every consumer, so it is allow-listed
-const RAW = 'stroke="#292D32" stroke-linejoin="miter" stroke-miterlimit="7"'; // custom miterlimit forces the raw fallback
+const RAW = 'stroke="#292D32" transform="translate(0 0)"'; // a transform forces the raw fallback
 
 test('raw fallback keeps harmless artwork and swaps the ink colour', () => {
   const r = normalizeSvg(wrap(`<path d="M1 1H5" ${RAW}/>`), 'linear');

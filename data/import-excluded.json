@@ -1,0 +1,67 @@
+[
+ {
+  "from": "Alternative_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Bicycle_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Bicycle2_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "renders incorrectly (filled outline export)"
+ },
+ {
+  "from": "Cash_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Chat_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Female_Women_Gender_Comp_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Gender_Comp_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Lock_Password_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Low_WiFi_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Male_Man_Gender_Comp_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Offer_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Recycle_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ },
+ {
+  "from": "Vouchers_Icon_UIA.svg",
+  "zip": 31,
+  "reason": "uses <use>/<mask> (outside-stroke export); re-export with \"Outline stroke\""
+ }
+]

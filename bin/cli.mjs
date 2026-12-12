@@ -37,7 +37,8 @@ const loadData = (style) => {
   if (!file) die(`icon data for "${style}" is missing from this install. Try: npm install @moeinmnia/icon@latest`);
   return JSON.parse(readFileSync(file, "utf8"));
 };
-const STYLES = Object.keys(catalog.styles);
+// styles without any icon are never offered (an old catalog may still list them as empty arrays)
+const STYLES = Object.keys(catalog.styles).filter((s) => catalog.styles[s].length > 0);
 
 const die = (m) => {
   console.error(`\u2716 ${m}`);

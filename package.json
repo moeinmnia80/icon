@@ -1,7 +1,7 @@
 {
   "name": "@moeinmnia/icon",
-  "version": "2.0.2",
-  "description": "A tree-shakable React icon library with 6 hand-tuned styles (linear, bold, outline, twotone, bulk, broken), synced from Figma. Includes a CLI to copy only the icons you use straight into your codebase.",
+  "version": "2.1.0",
+  "description": "A tree-shakable React icon library: 1,100+ linear icons as zero-dependency SVG components, plus a CLI to copy only the icons you use straight into your codebase.",
   "license": "MIT",
   "type": "module",
   "sideEffects": false,

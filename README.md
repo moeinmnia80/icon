@@ -1,6 +1,6 @@
 # @moeinmnia/icon
 
-A **tree-shakable React icon library** with 6 styles — `linear` · `bold` · `outline` · `twotone` · `bulk` · `broken` — synced from a single Figma source and shipped as zero-dependency SVG components.
+A **tree-shakable React icon library** with **1,104 icons** in the `linear` style, shipped as zero-dependency SVG components. Icons are named by what they are (`wallet`, `heart`, `bitcoin-btc`) — nothing else in the name. The `bold`, `outline`, `twotone`, `bulk` and `broken` entry points exist but are empty until those styles are imported.
 
 ```tsx
 import { Heart, Camera } from '@moeinmnia/icon/bold';
@@ -15,7 +15,7 @@ import { Heart as HeartLinear } from '@moeinmnia/icon/linear';
 
 ## Features
 
-- **6 styles, one entry point each** — import only what you use; bundlers tree-shake the rest
+- **One entry point per style** (currently `linear`) — import only what you use; bundlers tree-shake the rest
 - **`currentColor` by default** — works with CSS, Tailwind `text-*`, or the `color` prop
 - **RSC-compatible** — no hooks, no `"use client"` directive needed
 - **Type-safe** — full TypeScript declarations, PascalCase exports
@@ -55,14 +55,14 @@ import { Wallet } from "@moeinmnia/icon/broken";
 
 ```bash
 npx @moeinmnia/icon search wallet
-npx @moeinmnia/icon list --style=bulk --category=Money
-npx @moeinmnia/icon add heart camera --style=bold --out=src/components/icons
+npx @moeinmnia/icon list --category=Brands
+npx @moeinmnia/icon add heart camera --out=src/components/icons
 ```
 
 `add` copies plain `.ts` files plus one tiny `icon-base.ts` into your project — **zero runtime dependency** on this package:
 
 ```tsx
-import { Heart } from "./components/icons/bold";
+import { Heart } from "./components/icons/linear";
 ```
 
 ## How icons are stored
@@ -77,6 +77,24 @@ export const Camera = icon("Camera", "bulk", [
 ```
 
 Odd-sized artwork is centred on the 24-grid, never stretched. Artwork that can't be expressed as plain paths (gradients, masks, transforms) falls back to raw markup instead of being dropped — see `data/generate-report.json`.
+
+## Categories and naming
+
+| category | what | notes |
+|---|---|---|
+| `Misc` | core icon set (906) | 24×24, stroke 1.5 |
+| `Brands` | crypto coins and brand marks (97) | e.g. `bitcoin-btc`, `cardano-ada` |
+| `UI` | app UI set (101) | 16×16 grid, stroke 1.2 — scales to `size` like the rest |
+
+Two different icons that share a name get a numeric suffix (`clock`, `clock-2`; the second one is the one that was exported later).
+`data/import-map.json` lists every icon's original file name, and `data/import-excluded.json` lists exports that were left out because they can't be converted to clean paths (they use `<mask>` / `<use>`): re-export them with *Outline stroke* in Figma.
+
+## Importing exported SVG folders
+
+```bash
+node scripts/import-zips.mjs <folder with z0..zN> data   # -> data/linear/*.svg + manifest
+npm run build && npm test
+```
 
 ## Syncing from Figma
 

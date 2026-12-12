@@ -1,0 +1,6626 @@
+[
+ {
+  "slug": "award",
+  "from": "award.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "book-1",
+  "from": "book-1.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "book",
+  "from": "book.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "bookmark-2",
+  "from": "bookmark-2.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "bookmark",
+  "from": "bookmark.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "briefcase",
+  "from": "briefcase.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "brifecase-cross",
+  "from": "brifecase-cross.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "brifecase-tick",
+  "from": "brifecase-tick.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "brifecase-timer",
+  "from": "brifecase-timer.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "calculator",
+  "from": "calculator.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "clipboard",
+  "from": "clipboard.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "gift",
+  "from": "gift.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "note-2",
+  "from": "note-2.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "note",
+  "from": "note.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "teacher",
+  "from": "teacher.svg",
+  "zip": 0,
+  "group": "core"
+ },
+ {
+  "slug": "3d-cube-scan",
+  "from": "3d-cube-scan.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "3d-rotate",
+  "from": "3d-rotate.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "3d-square",
+  "from": "3d-square.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "box-1",
+  "from": "box-1.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "box-add",
+  "from": "box-add.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "box-remove",
+  "from": "box-remove.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "box-search",
+  "from": "box-search.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "box-tick",
+  "from": "box-tick.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "box-time",
+  "from": "box-time.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "box",
+  "from": "box.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "convert-3d-cube",
+  "from": "convert-3d-cube.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "group-1",
+  "from": "group-1.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "group",
+  "from": "group.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "truck-remove",
+  "from": "truck-remove.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "truck-tick",
+  "from": "truck-tick.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "truck-time",
+  "from": "truck-time.svg",
+  "zip": 1,
+  "group": "core"
+ },
+ {
+  "slug": "alarm",
+  "from": "alarm.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "check",
+  "from": "check.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "eye-slash",
+  "from": "eye-slash.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "eye",
+  "from": "eye.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "finger-cricle",
+  "from": "finger-cricle.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "finger-scan",
+  "from": "finger-scan.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "key-square",
+  "from": "key-square.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "key",
+  "from": "key.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "lock-1",
+  "from": "lock-1.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "lock-circle",
+  "from": "lock-circle.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "lock-slash",
+  "from": "lock-slash.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "lock",
+  "from": "lock.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "password-check",
+  "from": "password-check.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "radar",
+  "from": "radar.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "scan-barcode",
+  "from": "scan-barcode.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "scan",
+  "from": "scan.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "scanner",
+  "from": "scanner.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "scanning",
+  "from": "scanning.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "security-safe",
+  "from": "security-safe.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "security-user",
+  "from": "security-user.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "security",
+  "from": "security.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "shield-cross",
+  "from": "shield-cross.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "shield-search",
+  "from": "shield-search.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "shield-security",
+  "from": "shield-security.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "shield-slash",
+  "from": "shield-slash.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "shield-tick",
+  "from": "shield-tick.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "shield",
+  "from": "shield.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "unlock",
+  "from": "unlock.svg",
+  "zip": 2,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-square",
+  "from": "arrow-square.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "arrow",
+  "from": "arrow.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "direct-down",
+  "from": "direct-down.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "direct-left",
+  "from": "direct-left.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "direct-right",
+  "from": "direct-right.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "direct-up",
+  "from": "direct-up.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "discover",
+  "from": "discover.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "global-edit",
+  "from": "global-edit.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "global-refresh",
+  "from": "global-refresh.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "global-search",
+  "from": "global-search.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "global",
+  "from": "global.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "gps-slash",
+  "from": "gps-slash.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "gps",
+  "from": "gps.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "location-add",
+  "from": "location-add.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "location-cross",
+  "from": "location-cross.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "location-minus",
+  "from": "location-minus.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "location-slash",
+  "from": "location-slash.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "location-tick",
+  "from": "location-tick.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "location",
+  "from": "location.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "map-1",
+  "from": "map-1.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "map",
+  "from": "map.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "picture-frame",
+  "from": "picture-frame.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "radar-2",
+  "from": "radar-2.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "radar-3",
+  "from": "radar.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "route-square",
+  "from": "route-square.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "routing-2",
+  "from": "routing-2.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "routing",
+  "from": "routing.svg",
+  "zip": 3,
+  "group": "core"
+ },
+ {
+  "slug": "device-message",
+  "from": "device-message.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "direct-inbox",
+  "from": "direct-inbox.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "direct-normal",
+  "from": "direct-normal.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "direct-notification",
+  "from": "direct-notification.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "direct-send",
+  "from": "direct-send.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "direct",
+  "from": "direct.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "directbox-default",
+  "from": "directbox-default.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "directbox-notif",
+  "from": "directbox-notif.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "directbox-receive",
+  "from": "directbox-receive.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "directbox-send",
+  "from": "directbox-send.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-2",
+  "from": "message-2.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-add-1",
+  "from": "message-add-1.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-add",
+  "from": "message-add.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-circle",
+  "from": "message-circle.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-edit",
+  "from": "message-edit.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-favorite",
+  "from": "message-favorite.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-minus",
+  "from": "message-minus.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-notif",
+  "from": "message-notif.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-remove",
+  "from": "message-remove.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-search",
+  "from": "message-search.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-square",
+  "from": "message-square.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-text-1",
+  "from": "message-text-1.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-text",
+  "from": "message-text.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-tick",
+  "from": "message-tick.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message-time",
+  "from": "message-time.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "message",
+  "from": "message.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "messages-1",
+  "from": "messages-1.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "messages-2",
+  "from": "messages-2.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "messages-3",
+  "from": "messages-3.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "messages",
+  "from": "messages.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "sms-edit",
+  "from": "sms-edit.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "sms-notification",
+  "from": "sms-notification.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "sms-search",
+  "from": "sms-search.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "sms-star",
+  "from": "sms-star.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "sms-tracking",
+  "from": "sms-tracking.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "sms",
+  "from": "sms.svg",
+  "zip": 4,
+  "group": "core"
+ },
+ {
+  "slug": "additem",
+  "from": "additem.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "backward-item-1",
+  "from": "backward-item-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "backward-item",
+  "from": "backward-item.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "bezier-1",
+  "from": "bezier-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "bezier",
+  "from": "bezier.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "blend-2",
+  "from": "blend-2.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "blend",
+  "from": "blend.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "blur-1",
+  "from": "blur-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "blur",
+  "from": "blur.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "brush-1",
+  "from": "brush-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "brush-2",
+  "from": "brush-2.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "brush-3",
+  "from": "brush-3.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "brush",
+  "from": "brush.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "bucket-circle-1",
+  "from": "bucket-circle-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "bucket-circle",
+  "from": "bucket-circle.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "bucket-square-1",
+  "from": "bucket-square-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "bucket-square",
+  "from": "bucket-square.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "color-swatch",
+  "from": "color-swatch.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "colorfilter",
+  "from": "colorfilter.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "colors-square-1",
+  "from": "colors-square-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "colors-square",
+  "from": "colors-square.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "component-1",
+  "from": "component-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "component",
+  "from": "component.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "copy-success",
+  "from": "copy-success.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "copy",
+  "from": "copy.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "designtools",
+  "from": "designtools.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "eraser-1",
+  "from": "eraser-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "eraser",
+  "from": "eraser.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "flash-circle-1",
+  "from": "flash-circle-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "flash-circle",
+  "from": "flash-circle.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "forward-item-1",
+  "from": "forward-item-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "forward-item",
+  "from": "forward-item.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "glass",
+  "from": "glass.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "group-1-2",
+  "from": "group-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "group-2",
+  "from": "group-2.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "group-3",
+  "from": "group-3.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "group-4",
+  "from": "group.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "layer",
+  "from": "layer.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "lifebuoy",
+  "from": "lifebuoy.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "magicpen",
+  "from": "magicpen.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "main-component-1",
+  "from": "main-component-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "main-component",
+  "from": "main-component.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "mask-1",
+  "from": "mask-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "mask-2",
+  "from": "mask-2.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "mask-3",
+  "from": "mask-3.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "mask",
+  "from": "mask.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "omega-circle-1",
+  "from": "omega-circle-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "omega-circle",
+  "from": "omega-circle.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "omega-square-1",
+  "from": "omega-square-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "omega-square",
+  "from": "omega-square.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "paintbucket",
+  "from": "paintbucket.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "path-2",
+  "from": "path-2.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "path-square",
+  "from": "path-square.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "path",
+  "from": "path.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-add-1",
+  "from": "pen-add-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-add",
+  "from": "pen-add.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-close-1",
+  "from": "pen-close-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-close",
+  "from": "pen-close.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-remove-1",
+  "from": "pen-remove-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-remove",
+  "from": "pen-remove.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-tool-1",
+  "from": "pen-tool-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-tool-2-1",
+  "from": "pen-tool-2-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-tool-2",
+  "from": "pen-tool-2.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "pen-tool",
+  "from": "pen-tool.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "recovery-convert",
+  "from": "recovery-convert.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "ruler",
+  "from": "ruler.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "ruler-pen",
+  "from": "ruler&pen.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "scissor-1",
+  "from": "scissor-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "scissor",
+  "from": "scissor.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "shapes-1",
+  "from": "shapes-1.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "shapes-2",
+  "from": "shapes-2.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "shapes",
+  "from": "shapes.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "size",
+  "from": "size.svg",
+  "zip": 5,
+  "group": "core"
+ },
+ {
+  "slug": "3square",
+  "from": "3square.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "align-bottom",
+  "from": "align-bottom.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "align-horizontally",
+  "from": "align-horizontally.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "align-left",
+  "from": "align-left.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "align-right",
+  "from": "align-right.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "align-vertically",
+  "from": "align-vertically.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "convertshape-2",
+  "from": "convertshape-2.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "convertshape",
+  "from": "convertshape.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "crop",
+  "from": "crop.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "element-1",
+  "from": "element-1.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "element-2",
+  "from": "element-2.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "element-3",
+  "from": "element-3.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "element-4",
+  "from": "element-4.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "element-equal",
+  "from": "element-equal.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "element-plus",
+  "from": "element-plus.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "fatrows",
+  "from": "fatrows.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "format-circle",
+  "from": "format-circle.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "format-square",
+  "from": "format-square.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "frame",
+  "from": "frame.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-1",
+  "from": "grid-1.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-2",
+  "from": "grid-2.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-3",
+  "from": "grid-3.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-4",
+  "from": "grid-4.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-5",
+  "from": "grid-5.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-6",
+  "from": "grid-6.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-7",
+  "from": "grid-7.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-8",
+  "from": "grid-8.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-9",
+  "from": "grid-9.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-edit",
+  "from": "grid-edit.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-eraser",
+  "from": "grid-eraser.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "grid-lock",
+  "from": "grid-lock.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "kanban",
+  "from": "kanban.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "maximize-1",
+  "from": "maximize-1.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "maximize-2",
+  "from": "maximize-2.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "maximize-3",
+  "from": "maximize-3.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "maximize-4",
+  "from": "maximize-4.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "maximize",
+  "from": "maximize.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "rotate-left",
+  "from": "rotate-left.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "rotate-right",
+  "from": "rotate-right.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "row-horizontal",
+  "from": "row-horizontal.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "row-vertical",
+  "from": "row-vertical.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "slider-horizontal-1",
+  "from": "slider-horizontal-1.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "slider-horizontal",
+  "from": "slider-horizontal.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "slider-vertical-1",
+  "from": "slider-vertical-1.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "slider-vertical",
+  "from": "slider-vertical.svg",
+  "zip": 6,
+  "group": "core"
+ },
+ {
+  "slug": "bag-2",
+  "from": "bag-2.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bag-cross-1",
+  "from": "bag-cross-1.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bag-cross",
+  "from": "bag-cross.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bag-happy",
+  "from": "bag-happy.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bag-tick-2",
+  "from": "bag-tick-2.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bag-tick",
+  "from": "bag-tick.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bag-timer",
+  "from": "bag-timer.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bag",
+  "from": "bag.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "barcode",
+  "from": "barcode.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "shop-add",
+  "from": "shop-add.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "shop-remove",
+  "from": "shop-remove.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "shop",
+  "from": "shop.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "shopping-bag",
+  "from": "shopping-bag.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "shopping-cart",
+  "from": "shopping-cart.svg",
+  "zip": 7,
+  "group": "core"
+ },
+ {
+  "slug": "bitcoin-card",
+  "from": "bitcoin-card.svg",
+  "zip": 8,
+  "group": "core"
+ },
+ {
+  "slug": "bitcoin-convert",
+  "from": "bitcoin-convert.svg",
+  "zip": 8,
+  "group": "core"
+ },
+ {
+  "slug": "bitcoin-refresh",
+  "from": "bitcoin-refresh.svg",
+  "zip": 8,
+  "group": "core"
+ },
+ {
+  "slug": "buy-crypto",
+  "from": "buy-crypto.svg",
+  "zip": 8,
+  "group": "core"
+ },
+ {
+  "slug": "card-coin",
+  "from": "card-coin.svg",
+  "zip": 8,
+  "group": "core"
+ },
+ {
+  "slug": "trade",
+  "from": "trade.svg",
+  "zip": 8,
+  "group": "core"
+ },
+ {
+  "slug": "archive-book",
+  "from": "archive-book.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "bill",
+  "from": "bill.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "clipboard-close",
+  "from": "clipboard-close.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "clipboard-export",
+  "from": "clipboard-export.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "clipboard-import",
+  "from": "clipboard-import.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "clipboard-text",
+  "from": "clipboard-text.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "clipboard-tick",
+  "from": "clipboard-tick.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "copyright",
+  "from": "copyright.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "creative-commons",
+  "from": "creative-commons.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-cloud",
+  "from": "document-cloud.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-copy",
+  "from": "document-copy.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-download",
+  "from": "document-download.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-favorite",
+  "from": "document-favorite.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-filter",
+  "from": "document-filter.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-forward",
+  "from": "document-forward.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-like",
+  "from": "document-like.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-normal",
+  "from": "document-normal.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-previous",
+  "from": "document-previous.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-sketch",
+  "from": "document-sketch.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-text-1",
+  "from": "document-text-1.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-text",
+  "from": "document-text.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document-upload",
+  "from": "document-upload.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "document",
+  "from": "document.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "edit-2",
+  "from": "edit-2.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "edit",
+  "from": "edit.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "menu-board",
+  "from": "menu-board.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "note-1",
+  "from": "note-1.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "note-add",
+  "from": "note-add.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "note-favorite",
+  "from": "note-favorite.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "note-remove",
+  "from": "note-remove.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "note-text",
+  "from": "note-text.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "note-3",
+  "from": "note.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "stickynote",
+  "from": "stickynote.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "task-square",
+  "from": "task-square.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "task",
+  "from": "task.svg",
+  "zip": 9,
+  "group": "core"
+ },
+ {
+  "slug": "code-1",
+  "from": "code-1.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "code-circle",
+  "from": "code-circle.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "code",
+  "from": "code.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "command-square",
+  "from": "command-square.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "command",
+  "from": "command.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "data-2",
+  "from": "data-2.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "data",
+  "from": "data.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "document-code-2",
+  "from": "document-code-2.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "document-code",
+  "from": "document-code.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hashtag-down",
+  "from": "hashtag-down.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hashtag-up",
+  "from": "hashtag-up.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hashtag",
+  "from": "hashtag.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hierarchy-2",
+  "from": "hierarchy-2.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hierarchy-3",
+  "from": "hierarchy-3.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hierarchy-square-2",
+  "from": "hierarchy-square-2.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hierarchy-square-3",
+  "from": "hierarchy-square-3.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hierarchy-square",
+  "from": "hierarchy-square.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "hierarchy",
+  "from": "hierarchy.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "message-programming",
+  "from": "message-programming.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "mobile-programming",
+  "from": "mobile-programming.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "programming-arrow",
+  "from": "programming-arrow.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "programming-arrows",
+  "from": "programming-arrows.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "scroll",
+  "from": "scroll.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "sidebar-bottom",
+  "from": "sidebar-bottom.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "sidebar-left",
+  "from": "sidebar-left.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "sidebar-right",
+  "from": "sidebar-right.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "sidebar-top",
+  "from": "sidebar-top.svg",
+  "zip": 10,
+  "group": "core"
+ },
+ {
+  "slug": "3dcube",
+  "from": "3dcube.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "3full",
+  "from": "3full.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "add-circle",
+  "from": "add-circle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "add-square",
+  "from": "add-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "add",
+  "from": "add.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "archive",
+  "from": "archive.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "autobrightness",
+  "from": "autobrightness.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "battery-charging",
+  "from": "battery-charging.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "battery-disable",
+  "from": "battery-disable.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "battery-empty-1",
+  "from": "battery-empty-1.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "battery-empty",
+  "from": "battery-empty.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "battery-full",
+  "from": "battery-full.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "box-2",
+  "from": "box-2.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "broom",
+  "from": "broom.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "bubble",
+  "from": "bubble.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "cake",
+  "from": "cake.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "cd",
+  "from": "cd.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "chart",
+  "from": "chart.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "chrome",
+  "from": "chrome.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "close-circle",
+  "from": "close-circle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "close-square",
+  "from": "close-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "coffee",
+  "from": "coffee.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "computing",
+  "from": "computing.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "crown-1",
+  "from": "crown-1.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "crown",
+  "from": "crown.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "cup",
+  "from": "cup.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "danger",
+  "from": "danger.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "diamonds",
+  "from": "diamonds.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "discover-2",
+  "from": "discover.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "emoji-happy",
+  "from": "emoji-happy.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "emoji-normal",
+  "from": "emoji-normal.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "emoji-sad",
+  "from": "emoji-sad.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "filter-add",
+  "from": "filter-add.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "filter-edit",
+  "from": "filter-edit.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "filter-remove",
+  "from": "filter-remove.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "filter-search",
+  "from": "filter-search.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "filter-square",
+  "from": "filter-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "filter-tick",
+  "from": "filter-tick.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "filter",
+  "from": "filter.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "flag-2",
+  "from": "flag-2.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "flag",
+  "from": "flag.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "flash-circle-2",
+  "from": "flash-circle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "flash-slash",
+  "from": "flash-slash.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "flash",
+  "from": "flash.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "ghost",
+  "from": "ghost.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "glass-2",
+  "from": "glass.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "grammerly",
+  "from": "grammerly.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "group-1-3",
+  "from": "group-1.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "group-2-2",
+  "from": "group-2.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "group-5",
+  "from": "group.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "happyemoji",
+  "from": "happyemoji.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "home-2",
+  "from": "home-2.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "home-wifi",
+  "from": "home-wifi.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "home",
+  "from": "home.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "info-circle",
+  "from": "info-circle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "information",
+  "from": "information.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "instagram",
+  "from": "instagram.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "judge",
+  "from": "judge.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "lamp",
+  "from": "lamp.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "level",
+  "from": "level.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "menu",
+  "from": "menu.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "milk",
+  "from": "milk.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "minus-cirlce",
+  "from": "minus-cirlce.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "minus-square",
+  "from": "minus-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "minus",
+  "from": "minus.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "mirror",
+  "from": "mirror.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "more-circle",
+  "from": "more-circle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "more-square",
+  "from": "more-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "mouse-circle",
+  "from": "mouse-circle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "mouse-square",
+  "from": "mouse-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "mouse",
+  "from": "mouse.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "pet",
+  "from": "pet.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "ranking",
+  "from": "ranking.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "reserve",
+  "from": "reserve.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "safe-home",
+  "from": "safe-home.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "send-2",
+  "from": "send-2.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "send",
+  "from": "send.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "share",
+  "from": "share.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "signpost",
+  "from": "signpost.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "slash",
+  "from": "slash.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "slider",
+  "from": "slider.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "smart-home",
+  "from": "smart-home.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "sort",
+  "from": "sort.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "sound",
+  "from": "sound.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "speedometer",
+  "from": "speedometer.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "status",
+  "from": "status.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "sticker",
+  "from": "sticker.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "story",
+  "from": "story.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "tag-cross",
+  "from": "tag-cross.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "tag-right",
+  "from": "tag-right.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "tick-circle",
+  "from": "tick-circle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "tick-square",
+  "from": "tick-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "trash",
+  "from": "trash.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "tree",
+  "from": "tree.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "triangle",
+  "from": "triangle.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "trush-square",
+  "from": "trush-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "verify",
+  "from": "verify.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "warning-2",
+  "from": "warning-2.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "weight",
+  "from": "weight.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "wifi-square",
+  "from": "wifi-square.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "wifi",
+  "from": "wifi.svg",
+  "zip": 11,
+  "group": "core"
+ },
+ {
+  "slug": "24-support",
+  "from": "24-support.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "dislike",
+  "from": "dislike.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart-add",
+  "from": "heart-add.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart-circle",
+  "from": "heart-circle.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart-edit",
+  "from": "heart-edit.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart-remove",
+  "from": "heart-remove.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart-search",
+  "from": "heart-search.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart-slash",
+  "from": "heart-slash.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart-tick",
+  "from": "heart-tick.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "heart",
+  "from": "heart.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "like-1",
+  "from": "like-1.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "like-dislike",
+  "from": "like-dislike.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "like-shapes",
+  "from": "like-shapes.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "like-tag",
+  "from": "like-tag.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "like",
+  "from": "like.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "lovely",
+  "from": "lovely.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "magic-star",
+  "from": "magic-star.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "medal-star",
+  "from": "medal-star.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "medal",
+  "from": "medal.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "message-question",
+  "from": "message-question.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "ranking-2",
+  "from": "ranking.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "smileys",
+  "from": "smileys.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "star-1",
+  "from": "star-1.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "star-slash",
+  "from": "star-slash.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "star",
+  "from": "star.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "unlimited",
+  "from": "unlimited.svg",
+  "zip": 12,
+  "group": "core"
+ },
+ {
+  "slug": "lamp-charge",
+  "from": "lamp-charge.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "lamp-on",
+  "from": "lamp-on.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "lamp-slash",
+  "from": "lamp-slash.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "notification-1",
+  "from": "notification-1.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "notification-bing",
+  "from": "notification-bing.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "notification-circle",
+  "from": "notification-circle.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "notification-favorite",
+  "from": "notification-favorite.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "notification-status",
+  "from": "notification-status.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "notification",
+  "from": "notification.svg",
+  "zip": 13,
+  "group": "core"
+ },
+ {
+  "slug": "archive-add",
+  "from": "archive-add.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "archive-minus",
+  "from": "archive-minus.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "archive-slash",
+  "from": "archive-slash.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "archive-tick",
+  "from": "archive-tick.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "book-saved",
+  "from": "book-saved.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "book-square",
+  "from": "book-square.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "frame-2",
+  "from": "frame.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-square",
+  "from": "receipt-square.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "save-2",
+  "from": "save-2.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "save-add",
+  "from": "save-add.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "save-minus",
+  "from": "save-minus.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "save-remove",
+  "from": "save-remove.svg",
+  "zip": 14,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-1",
+  "from": "calendar-1.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-2",
+  "from": "calendar-2.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-add",
+  "from": "calendar-add.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-circle",
+  "from": "calendar-circle.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-edit",
+  "from": "calendar-edit.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-remove",
+  "from": "calendar-remove.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-search",
+  "from": "calendar-search.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar-tick",
+  "from": "calendar-tick.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "calendar",
+  "from": "calendar.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "clock",
+  "from": "clock.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "security-time",
+  "from": "security-time.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "timer-1",
+  "from": "timer-1.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "timer-pause",
+  "from": "timer-pause.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "timer-start",
+  "from": "timer-start.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "timer",
+  "from": "timer.svg",
+  "zip": 15,
+  "group": "core"
+ },
+ {
+  "slug": "airdrop",
+  "from": "airdrop.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "airpod",
+  "from": "airpod.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "airpods",
+  "from": "airpods.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "bluetooth-2",
+  "from": "bluetooth-2.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "bluetooth-circle",
+  "from": "bluetooth-circle.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "bluetooth-rectangle",
+  "from": "bluetooth-rectangle.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "bluetooth",
+  "from": "bluetooth.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "clock-2",
+  "from": "clock.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-add",
+  "from": "cloud-add.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-change",
+  "from": "cloud-change.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-connection",
+  "from": "cloud-connection.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-remove",
+  "from": "cloud-remove.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "cpu-charge",
+  "from": "cpu-charge.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "cpu-setting",
+  "from": "cpu-setting.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "cpu",
+  "from": "cpu.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "devices",
+  "from": "devices.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "driver-2",
+  "from": "driver-2.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "driver-refresh",
+  "from": "driver-refresh.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "driver",
+  "from": "driver.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "electricity",
+  "from": "electricity.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "external-drive",
+  "from": "external-drive.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "folder-connection",
+  "from": "folder-connection.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "game",
+  "from": "game.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "gameboy",
+  "from": "gameboy.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "headphone",
+  "from": "headphone.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "headphones",
+  "from": "headphones.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "keyboard-open",
+  "from": "keyboard-open.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "keyboard",
+  "from": "keyboard.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "lamp-2",
+  "from": "lamp.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "microscope",
+  "from": "microscope.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "mirroring-screen",
+  "from": "mirroring-screen.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "mobile",
+  "from": "mobile.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "monitor-mobbile",
+  "from": "monitor-mobbile.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "monitor-recorder",
+  "from": "monitor-recorder.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "monitor",
+  "from": "monitor.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "mouse-2",
+  "from": "mouse.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "music-play",
+  "from": "music-play.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "printer-slash",
+  "from": "printer-slash.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "printer",
+  "from": "printer.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "ram-2",
+  "from": "ram-2.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "ram",
+  "from": "ram.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "simcard-1",
+  "from": "simcard-1.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "simcard-2",
+  "from": "simcard-2.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "simcard",
+  "from": "simcard.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "speaker",
+  "from": "speaker.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "watch-status",
+  "from": "watch-status.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "watch",
+  "from": "watch.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "weight-2",
+  "from": "weight.svg",
+  "zip": 16,
+  "group": "core"
+ },
+ {
+  "slug": "call-add",
+  "from": "call-add.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call-calling",
+  "from": "call-calling.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call-incoming",
+  "from": "call-incoming.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call-minus",
+  "from": "call-minus.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call-outgoing",
+  "from": "call-outgoing.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call-received",
+  "from": "call-received.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call-remove",
+  "from": "call-remove.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call-slash",
+  "from": "call-slash.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "call",
+  "from": "call.svg",
+  "zip": 17,
+  "group": "core"
+ },
+ {
+  "slug": "activity",
+  "from": "activity.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "chart-1",
+  "from": "chart-1.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "chart-2",
+  "from": "chart-2.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "chart-21",
+  "from": "chart-21.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "chart-success",
+  "from": "chart-success.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "chart-3",
+  "from": "chart.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "diagram",
+  "from": "diagram.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "favorite-chart",
+  "from": "favorite-chart.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "frame-3",
+  "from": "frame.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "graph",
+  "from": "graph.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "hashtag-2",
+  "from": "hashtag.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "health",
+  "from": "health.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "home-hashtag",
+  "from": "home-hashtag.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "home-trend-down",
+  "from": "home-trend-down.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "home-trend-up",
+  "from": "home-trend-up.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "personalcard",
+  "from": "personalcard.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "presention-chart",
+  "from": "presention-chart.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "status-up",
+  "from": "status-up.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "trend-down",
+  "from": "trend-down.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "trend-up",
+  "from": "trend-up.svg",
+  "zip": 18,
+  "group": "core"
+ },
+ {
+  "slug": "bank",
+  "from": "bank.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "building-3",
+  "from": "building-3.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "building-4",
+  "from": "building-4.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "building",
+  "from": "building.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "buildings-2",
+  "from": "buildings-2.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "buildings",
+  "from": "buildings.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "buliding",
+  "from": "buliding.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "courthouse",
+  "from": "courthouse.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "hospital",
+  "from": "hospital.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "house-2",
+  "from": "house-2.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "house",
+  "from": "house.svg",
+  "zip": 19,
+  "group": "core"
+ },
+ {
+  "slug": "aquarius",
+  "from": "aquarius.svg",
+  "zip": 20,
+  "group": "core"
+ },
+ {
+  "slug": "gemini-2",
+  "from": "gemini-2.svg",
+  "zip": 20,
+  "group": "core"
+ },
+ {
+  "slug": "gemini",
+  "from": "gemini.svg",
+  "zip": 20,
+  "group": "core"
+ },
+ {
+  "slug": "man",
+  "from": "man.svg",
+  "zip": 20,
+  "group": "core"
+ },
+ {
+  "slug": "sagittarius",
+  "from": "sagittarius.svg",
+  "zip": 20,
+  "group": "core"
+ },
+ {
+  "slug": "woman",
+  "from": "woman.svg",
+  "zip": 20,
+  "group": "core"
+ },
+ {
+  "slug": "search-favorite-1",
+  "from": "search-favorite-1.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-favorite",
+  "from": "search-favorite.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-normal-1",
+  "from": "search-normal-1.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-normal",
+  "from": "search-normal.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-status-1",
+  "from": "search-status-1.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-status",
+  "from": "search-status.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-zoom-in-1",
+  "from": "search-zoom-in-1.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-zoom-in",
+  "from": "search-zoom-in.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-zoom-out-1",
+  "from": "search-zoom-out-1.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "search-zoom-out",
+  "from": "search-zoom-out.svg",
+  "zip": 21,
+  "group": "core"
+ },
+ {
+  "slug": "dribbble",
+  "from": "dribbble.svg",
+  "zip": 22,
+  "group": "core"
+ },
+ {
+  "slug": "nexo-nexo",
+  "from": "nexo-(nexo).svg",
+  "zip": 22,
+  "group": "core"
+ },
+ {
+  "slug": "trello",
+  "from": "trello.svg",
+  "zip": 22,
+  "group": "core"
+ },
+ {
+  "slug": "vuesax",
+  "from": "vuesax.svg",
+  "zip": 22,
+  "group": "core"
+ },
+ {
+  "slug": "audio-square",
+  "from": "audio-square.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "backward-10-seconds",
+  "from": "backward-10-seconds.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "backward-15-seconds",
+  "from": "backward-15-seconds.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "backward-5-seconds",
+  "from": "backward-5-seconds.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "backward",
+  "from": "backward.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "camera-slash",
+  "from": "camera-slash.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "camera",
+  "from": "camera.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "devices-2",
+  "from": "devices.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "forward-10-seconds",
+  "from": "forward-10-seconds.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "forward-15-seconds",
+  "from": "forward-15-seconds.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "forward-5-seconds",
+  "from": "forward-5-seconds.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "forward",
+  "from": "forward.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-add",
+  "from": "gallery-add.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-edit",
+  "from": "gallery-edit.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-export",
+  "from": "gallery-export.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-favorite",
+  "from": "gallery-favorite.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-import",
+  "from": "gallery-import.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-remove",
+  "from": "gallery-remove.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-slash",
+  "from": "gallery-slash.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery-tick",
+  "from": "gallery-tick.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "gallery",
+  "from": "gallery.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "group-6",
+  "from": "group.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "image",
+  "from": "image.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "maximize-circle",
+  "from": "maximize-circle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "microphone-2",
+  "from": "microphone-2.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "microphone-slash-1",
+  "from": "microphone-slash-1.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "microphone-slash",
+  "from": "microphone-slash.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "microphone",
+  "from": "microphone.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "mini-music-sqaure",
+  "from": "mini-music-sqaure.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-circle",
+  "from": "music-circle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-dashboard",
+  "from": "music-dashboard.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-filter",
+  "from": "music-filter.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-library-2",
+  "from": "music-library-2.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-playlist",
+  "from": "music-playlist.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-square-add",
+  "from": "music-square-add.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-square-remove",
+  "from": "music-square-remove.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-square-search",
+  "from": "music-square-search.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music-square",
+  "from": "music-square.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "music",
+  "from": "music.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "musicnote",
+  "from": "musicnote.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "next",
+  "from": "next.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "note-square",
+  "from": "note-square.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "pause-circle",
+  "from": "pause-circle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "pause",
+  "from": "pause.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "play-add",
+  "from": "play-add.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "play-circle",
+  "from": "play-circle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "play-cricle",
+  "from": "play-cricle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "play-remove",
+  "from": "play-remove.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "play",
+  "from": "play.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "previous",
+  "from": "previous.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "radio",
+  "from": "radio.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "record-circle",
+  "from": "record-circle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "record",
+  "from": "record.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "repeate-music",
+  "from": "repeate-music.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "repeate-one",
+  "from": "repeate-one.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "scissor-2",
+  "from": "scissor.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "screenmirroring",
+  "from": "screenmirroring.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "stop-circle",
+  "from": "stop-circle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "stop",
+  "from": "stop.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "subtitle",
+  "from": "subtitle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-add",
+  "from": "video-add.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-circle",
+  "from": "video-circle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-horizontal",
+  "from": "video-horizontal.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-octagon",
+  "from": "video-octagon.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-play",
+  "from": "video-play.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-remove",
+  "from": "video-remove.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-slash",
+  "from": "video-slash.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-square",
+  "from": "video-square.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-tick",
+  "from": "video-tick.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-time",
+  "from": "video-time.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video-vertical",
+  "from": "video-vertical.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "video",
+  "from": "video.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "voice-cricle",
+  "from": "voice-cricle.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "voice-square",
+  "from": "voice-square.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "volume-cross",
+  "from": "volume-cross.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "volume-high",
+  "from": "volume-high.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "volume-low-1",
+  "from": "volume-low-1.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "volume-low",
+  "from": "volume-low.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "volume-mute",
+  "from": "volume-mute.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "volume-slash",
+  "from": "volume-slash.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "volume-up",
+  "from": "volume-up.svg",
+  "zip": 23,
+  "group": "core"
+ },
+ {
+  "slug": "arrange-circle-2",
+  "from": "arrange-circle-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrange-circle",
+  "from": "arrange-circle.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrange-square-2",
+  "from": "arrange-square-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrange-square",
+  "from": "arrange-square.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-2",
+  "from": "arrow-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-3",
+  "from": "arrow-3.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-bottom",
+  "from": "arrow-bottom.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-circle-down",
+  "from": "arrow-circle-down.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-circle-left",
+  "from": "arrow-circle-left.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-circle-right",
+  "from": "arrow-circle-right.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-down-1",
+  "from": "arrow-down-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-down-2",
+  "from": "arrow-down-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-down",
+  "from": "arrow-down.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-left-1",
+  "from": "arrow-left-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-left-2",
+  "from": "arrow-left-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-left-3",
+  "from": "arrow-left-3.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-left",
+  "from": "arrow-left.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-right-1",
+  "from": "arrow-right-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-right-2",
+  "from": "arrow-right-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-right-3",
+  "from": "arrow-right-3.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-right",
+  "from": "arrow-right.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-square-down",
+  "from": "arrow-square-down.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-square-left",
+  "from": "arrow-square-left.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-square-right",
+  "from": "arrow-square-right.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-square-up",
+  "from": "arrow-square-up.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-swap-horizontal",
+  "from": "arrow-swap-horizontal.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-up-1",
+  "from": "arrow-up-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-up-2",
+  "from": "arrow-up-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-up-3",
+  "from": "arrow-up-3.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "arrow-up",
+  "from": "arrow-up.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "back-square",
+  "from": "back-square.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "convert",
+  "from": "convert.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "export-1",
+  "from": "export-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "export-2",
+  "from": "export-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "export-3",
+  "from": "export-3.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "export",
+  "from": "export.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "forward-square",
+  "from": "forward-square.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "frame-1",
+  "from": "frame-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "frame-2-2",
+  "from": "frame-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "frame-4",
+  "from": "frame.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "import-1",
+  "from": "import-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "import-2",
+  "from": "import-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "import",
+  "from": "import.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "login-1",
+  "from": "login-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "login",
+  "from": "login.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "logout-1",
+  "from": "logout-1.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "logout",
+  "from": "logout.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "receive-square-2",
+  "from": "receive-square-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "receive-square",
+  "from": "receive-square.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "received",
+  "from": "received.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "redo",
+  "from": "redo.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "refresh-2",
+  "from": "refresh-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "refresh-circle",
+  "from": "refresh-circle.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "refresh-left-square",
+  "from": "refresh-left-square.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "refresh-right-square",
+  "from": "refresh-right-square.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "refresh-square-2",
+  "from": "refresh-square-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "refresh",
+  "from": "refresh.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "repeat-circle",
+  "from": "repeat-circle.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "repeat",
+  "from": "repeat.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "rotate-left-2",
+  "from": "rotate-left.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "rotate-right-2",
+  "from": "rotate-right.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "send-sqaure-2",
+  "from": "send-sqaure-2.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "send-square",
+  "from": "send-square.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "send-3",
+  "from": "send.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "undo",
+  "from": "undo.svg",
+  "zip": 24,
+  "group": "core"
+ },
+ {
+  "slug": "people",
+  "from": "people.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "profile-2user",
+  "from": "profile-2user.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "profile-add",
+  "from": "profile-add.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "profile-circle",
+  "from": "profile-circle.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "profile-delete",
+  "from": "profile-delete.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "profile-remove",
+  "from": "profile-remove.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "profile-tick",
+  "from": "profile-tick.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "profile",
+  "from": "profile.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "tag-user",
+  "from": "tag-user.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-add",
+  "from": "user-add.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-cirlce-add",
+  "from": "user-cirlce-add.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-edit",
+  "from": "user-edit.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-minus",
+  "from": "user-minus.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-octagon",
+  "from": "user-octagon.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-remove",
+  "from": "user-remove.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-search",
+  "from": "user-search.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-square",
+  "from": "user-square.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-tag",
+  "from": "user-tag.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user-tick",
+  "from": "user-tick.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "user",
+  "from": "user.svg",
+  "zip": 25,
+  "group": "core"
+ },
+ {
+  "slug": "airplane-square",
+  "from": "airplane-square.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "airplane",
+  "from": "airplane.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "bus",
+  "from": "bus.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "car",
+  "from": "car.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "driving",
+  "from": "driving.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "gas-station",
+  "from": "gas-station.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "ship",
+  "from": "ship.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "smart-car",
+  "from": "smart-car.svg",
+  "zip": 26,
+  "group": "core"
+ },
+ {
+  "slug": "archive-2",
+  "from": "archive.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-add",
+  "from": "card-add.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-edit",
+  "from": "card-edit.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-pos",
+  "from": "card-pos.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-receive",
+  "from": "card-receive.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-remove-1",
+  "from": "card-remove-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-remove",
+  "from": "card-remove.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-send",
+  "from": "card-send.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-slash",
+  "from": "card-slash.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-tick-1",
+  "from": "card-tick-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card-tick",
+  "from": "card-tick.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "card",
+  "from": "card.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "cards",
+  "from": "cards.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "chart-square",
+  "from": "chart-square.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "coin-1",
+  "from": "coin-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "coin",
+  "from": "coin.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "discount-circle",
+  "from": "discount-circle.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "discount-shape",
+  "from": "discount-shape.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "document-2",
+  "from": "document.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "dollar-circle",
+  "from": "dollar-circle.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "dollar-square",
+  "from": "dollar-square.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "empty-wallet-add",
+  "from": "empty-wallet-add.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "empty-wallet-change",
+  "from": "empty-wallet-change.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "empty-wallet-remove",
+  "from": "empty-wallet-remove.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "empty-wallet-tick",
+  "from": "empty-wallet-tick.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "empty-wallet-time",
+  "from": "empty-wallet-time.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "empty-wallet",
+  "from": "empty-wallet.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "group-1-4",
+  "from": "group-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "group-7",
+  "from": "group.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "math",
+  "from": "math.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-2",
+  "from": "money-2.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-3",
+  "from": "money-3.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-4",
+  "from": "money-4.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-add",
+  "from": "money-add.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-change",
+  "from": "money-change.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-forbidden",
+  "from": "money-forbidden.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-recive",
+  "from": "money-recive.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-remove",
+  "from": "money-remove.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-send",
+  "from": "money-send.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-tick",
+  "from": "money-tick.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money-time",
+  "from": "money-time.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "money",
+  "from": "money.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "moneys",
+  "from": "moneys.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "percentage-square",
+  "from": "percentage-square.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-1",
+  "from": "receipt-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-2-1",
+  "from": "receipt-2-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-2",
+  "from": "receipt-2.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-add",
+  "from": "receipt-add.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-discount",
+  "from": "receipt-discount.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-disscount",
+  "from": "receipt-disscount.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-edit",
+  "from": "receipt-edit.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-item",
+  "from": "receipt-item.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-minus",
+  "from": "receipt-minus.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-search",
+  "from": "receipt-search.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt-text",
+  "from": "receipt-text.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "receipt",
+  "from": "receipt.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "security-card",
+  "from": "security-card.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "strongbox-2",
+  "from": "strongbox-2.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "strongbox",
+  "from": "strongbox.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "tag-2",
+  "from": "tag-2.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "tag",
+  "from": "tag.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "ticket-2",
+  "from": "ticket-2.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "ticket-discount",
+  "from": "ticket-discount.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "ticket-expired",
+  "from": "ticket-expired.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "ticket-star",
+  "from": "ticket-star.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "ticket",
+  "from": "ticket.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "transaction-minus",
+  "from": "transaction-minus.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-1",
+  "from": "wallet-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-2",
+  "from": "wallet-2.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-3",
+  "from": "wallet-3.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-add-1",
+  "from": "wallet-add-1.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-add",
+  "from": "wallet-add.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-check",
+  "from": "wallet-check.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-minus",
+  "from": "wallet-minus.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-money",
+  "from": "wallet-money.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-remove",
+  "from": "wallet-remove.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet-search",
+  "from": "wallet-search.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "wallet",
+  "from": "wallet.svg",
+  "zip": 27,
+  "group": "core"
+ },
+ {
+  "slug": "attach-circle",
+  "from": "attach-circle.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "attach-square",
+  "from": "attach-square.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "eraser-2",
+  "from": "eraser.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "firstline",
+  "from": "firstline.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "language-circle",
+  "from": "language-circle.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "language-square",
+  "from": "language-square.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "link-1",
+  "from": "link-1.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "link-2",
+  "from": "link-2.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "link-21",
+  "from": "link-21.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "link-circle",
+  "from": "link-circle.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "link-square",
+  "from": "link-square.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "link",
+  "from": "link.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "maximize-5",
+  "from": "maximize.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "paperclip-2",
+  "from": "paperclip-2.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "paperclip",
+  "from": "paperclip.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "pharagraphspacing",
+  "from": "pharagraphspacing.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "quote-down-circle",
+  "from": "quote-down-circle.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "quote-down-square",
+  "from": "quote-down-square.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "quote-down",
+  "from": "quote-down.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "quote-up-circle",
+  "from": "quote-up-circle.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "quote-up-square",
+  "from": "quote-up-square.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "quote-up",
+  "from": "quote-up.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "smallcaps",
+  "from": "smallcaps.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "text-block",
+  "from": "text-block.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "text-bold",
+  "from": "text-bold.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "text-italic",
+  "from": "text-italic.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "text-underline",
+  "from": "text-underline.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "text",
+  "from": "text.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "textalign-center",
+  "from": "textalign-center.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "textalign-justifycenter",
+  "from": "textalign-justifycenter.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "textalign-justifyleft",
+  "from": "textalign-justifyleft.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "textalign-justifyright",
+  "from": "textalign-justifyright.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "textalign-left",
+  "from": "textalign-left.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "textalign-right",
+  "from": "textalign-right.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "translate",
+  "from": "translate.svg",
+  "zip": 28,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-cross",
+  "from": "cloud-cross.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-drizzle",
+  "from": "cloud-drizzle.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-fog",
+  "from": "cloud-fog.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-lightning",
+  "from": "cloud-lightning.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-minus",
+  "from": "cloud-minus.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-notif",
+  "from": "cloud-notif.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-plus",
+  "from": "cloud-plus.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-snow",
+  "from": "cloud-snow.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud-sunny",
+  "from": "cloud-sunny.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "cloud",
+  "from": "cloud.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "drop",
+  "from": "drop.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "flash-2",
+  "from": "flash.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "moon",
+  "from": "moon.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "sun-1",
+  "from": "sun-1.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "sun-fog",
+  "from": "sun-fog.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "sun",
+  "from": "sun.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "wind-2",
+  "from": "wind-2.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "wind",
+  "from": "wind.svg",
+  "zip": 29,
+  "group": "core"
+ },
+ {
+  "slug": "folder-2",
+  "from": "folder-2.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "folder-add",
+  "from": "folder-add.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "folder-cloud",
+  "from": "folder-cloud.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "folder-cross",
+  "from": "folder-cross.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "folder-favorite",
+  "from": "folder-favorite.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "folder-minus",
+  "from": "folder-minus.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "folder-open",
+  "from": "folder-open.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "folder",
+  "from": "folder.svg",
+  "zip": 30,
+  "group": "core"
+ },
+ {
+  "slug": "aave",
+  "from": "aave-(aave).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "android",
+  "from": "android.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "ankr",
+  "from": "ankr-(ankr).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "apple",
+  "from": "apple.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "augur-rep",
+  "from": "augur-(rep).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "autonio-niox",
+  "from": "autonio-(niox).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "avalanche-avax",
+  "from": "avalanche-(avax).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "be",
+  "from": "be.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "binance-coin-bnb",
+  "from": "binance-coin-(bnb).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "binance-usd-busd",
+  "from": "binance-usd-(busd).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "bitcoin-btc",
+  "from": "bitcoin-(btc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "blogger",
+  "from": "blogger.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "bootsrap",
+  "from": "bootsrap.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "cardano-ada",
+  "from": "cardano-(ada).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "celo",
+  "from": "celo-(celo).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "celsius-cel",
+  "from": "celsius-(cel)-.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "chainlink-link",
+  "from": "chainlink-(link).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "civic-cvc",
+  "from": "civic-(cvc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "dai",
+  "from": "dai-(dai).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "dash",
+  "from": "dash-(dash).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "decred-dcr",
+  "from": "decred-(dcr).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "dent",
+  "from": "dent-(dent).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "dropbox",
+  "from": "dropbox.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "educare-ekt",
+  "from": "educare-(ekt).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "emercoin-emc",
+  "from": "emercoin-(emc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "enjin-coin-enj",
+  "from": "enjin-coin-(enj).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "eos",
+  "from": "eos-(eos).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "ethereum-eth",
+  "from": "ethereum-(eth).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "ethereum-classic-etc",
+  "from": "ethereum-classic-(etc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "facebook",
+  "from": "facebook.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "figma-1",
+  "from": "figma-1.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "figma",
+  "from": "figma.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "frame-1-2",
+  "from": "frame-1.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "frame-5",
+  "from": "frame.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "framer",
+  "from": "framer.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "ftx-token-ftt",
+  "from": "ftx-token-(ftt).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "google-1",
+  "from": "google-1.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "google-play",
+  "from": "google-play.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "google",
+  "from": "google.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "harmony-one",
+  "from": "harmony-(one).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "hedera-hashgraph-hbar",
+  "from": "hedera-hashgraph-(hbar).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "hex",
+  "from": "hex-(hex).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "html-3",
+  "from": "html-3.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "html-5",
+  "from": "html-5.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "huobi-token-ht",
+  "from": "huobi-token-(ht).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "icon-icx",
+  "from": "icon-(icx).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "illustrator",
+  "from": "illustrator.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "iost",
+  "from": "iost-(iost).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "java-script",
+  "from": "java-script.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "js",
+  "from": "js.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "kyber-network-knc",
+  "from": "kyber-network-(knc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "litecoin-ltc",
+  "from": "litecoin(ltc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "maker-mkr",
+  "from": "maker-(mkr).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "messenger",
+  "from": "messenger.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "monero-xmr",
+  "from": "monero-(xmr).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "nebulas-nas",
+  "from": "nebulas-(nas).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "nem-xem",
+  "from": "nem-(xem).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "ocean-protocol-ocean",
+  "from": "ocean-protocol-(ocean).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "okb",
+  "from": "okb-(okb).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "ontology-ont",
+  "from": "ontology-(ont).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "paypal",
+  "from": "paypal.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "photoshop",
+  "from": "photoshop.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "polkadot-dot",
+  "from": "polkadot-(dot).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "polygon-matic",
+  "from": "polygon-(matic).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "polyswarm-nct",
+  "from": "polyswarm-(nct).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "python",
+  "from": "python.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "quant-qnt",
+  "from": "quant-(qnt).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "siacoin-sc",
+  "from": "siacoin-(sc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "slack",
+  "from": "slack.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "snapchat",
+  "from": "snapchat.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "solana-sol",
+  "from": "solana-(sol).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "spotify",
+  "from": "spotify.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "stacks-stx",
+  "from": "stacks-(stx).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "stellar-xlm",
+  "from": "stellar-(xlm).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "tenx-pay",
+  "from": "tenx-(pay).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "tether-usdt",
+  "from": "tether-(usdt).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "the-graph-grt",
+  "from": "the-graph-(grt).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "theta",
+  "from": "theta-(theta).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "thorchain-rune",
+  "from": "thorchain-(rune).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "triangle-2",
+  "from": "triangle.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "trontron-trx",
+  "from": "trontron-(trx).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "twitch",
+  "from": "twitch.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "ui8",
+  "from": "ui8.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "usd-coin-usdc",
+  "from": "usd-coin-(usdc).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "velas-vlx",
+  "from": "velas-(vlx).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "vibe",
+  "from": "vibe-(vibe).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "wanchain-wan-1",
+  "from": "wanchain-(wan)-1.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "wanchain-wan",
+  "from": "wanchain-(wan).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "whatsapp",
+  "from": "whatsapp.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "windows",
+  "from": "windows.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "wing",
+  "from": "wing-(wing).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "xd",
+  "from": "xd.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "xiaomi",
+  "from": "xiaomi.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "xrp",
+  "from": "xrp-(xrp).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "youtube",
+  "from": "youtube.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "zel",
+  "from": "zel-(zel).svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "zoom",
+  "from": "zoom.svg",
+  "zip": 22,
+  "group": "crypto"
+ },
+ {
+  "slug": "amount",
+  "from": "Amount_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "apartment-home",
+  "from": "Apartment_Home_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "attention",
+  "from": "Attention_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "baby",
+  "from": "Baby_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "baby2",
+  "from": "Baby2_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "back",
+  "from": "Back_Icons_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "backarrow",
+  "from": "BackArrow_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "bag-3",
+  "from": "Bag_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "bell",
+  "from": "Bell_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "birthday",
+  "from": "Birthday_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "box-3",
+  "from": "Box_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "brush-4",
+  "from": "Brush_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "business-company-building",
+  "from": "Business_Company_Building_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "calender-time-appointment",
+  "from": "Calender_Time_Appointment_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "callcentar-help",
+  "from": "Callcentar_Help_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "camira",
+  "from": "Camira_Icons_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "car-2",
+  "from": "Car_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "cart",
+  "from": "Cart_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "category-dashboard",
+  "from": "Category_Dashboard_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "checkbox",
+  "from": "CheckBox_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "checked",
+  "from": "Checked_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "close",
+  "from": "Close_Icons_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "close-na",
+  "from": "Close_NA_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "cloud-upload-download",
+  "from": "Cloud_Upload_Download_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "compound",
+  "from": "Compound_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "credit-card-1",
+  "from": "Credit_card_Icon_UIA-1.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "credit-card",
+  "from": "Credit_card_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "deliverybox",
+  "from": "DeliveryBox_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "doctor-earphone",
+  "from": "Doctor_Earphone_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "dots-menu",
+  "from": "Dots_Menu_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "e-prescriptions",
+  "from": "E-Prescriptions_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "e-prescriptions2",
+  "from": "E-Prescriptions2_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "edit-3",
+  "from": "Edit_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "edit-pen",
+  "from": "Edit_Pen_Icon.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "email",
+  "from": "Email_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "equal",
+  "from": "Equal_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "exclamation",
+  "from": "Exclamation _Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "eye-2",
+  "from": "Eye_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "eye-slash-2",
+  "from": "Eye_slash_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "faq",
+  "from": "FAQ_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "filter-2",
+  "from": "Filter_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "filter2-2",
+  "from": "Filter2_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "full-redo",
+  "from": "Full_Redo_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gallery-2",
+  "from": "Gallery_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gender-face-1",
+  "from": "Gender_Face_Comp_UIA-1.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gender-face-2",
+  "from": "Gender_Face_Comp_UIA-2.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gender-face",
+  "from": "Gender_Face_Comp_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gender",
+  "from": "Gender_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gender2-1",
+  "from": "Gender2_Comp_UIA-1.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gender2-2",
+  "from": "Gender2_Comp_UIA-2.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gender2",
+  "from": "Gender2_Comp_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "gift-2",
+  "from": "Gift_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "global-countries",
+  "from": "Global_Countries_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "heart-2",
+  "from": "Heart_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "help",
+  "from": "Help_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "hospital-2",
+  "from": "Hospital_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "id-1",
+  "from": "ID_Icon_UIA-1.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "id",
+  "from": "ID_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "languages",
+  "from": "Languages_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "link-3",
+  "from": "Link_Icon.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "location-2",
+  "from": "Location_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "location-target",
+  "from": "Location_Target_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "logout-2",
+  "from": "Logout_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "machine",
+  "from": "Machine_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "makeup",
+  "from": "Makeup_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "map-navigation",
+  "from": "Map_Navigation_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "mask-icom",
+  "from": "Mask_Icom_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "medicine-bottle",
+  "from": "Medicine_Bottle_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "menu-2",
+  "from": "Menu_Icons_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "message-3",
+  "from": "Message_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "minus-2",
+  "from": "Minus_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "no-location",
+  "from": "No_Location_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "not-covered-location",
+  "from": "Not_Covered_Location_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "note-4",
+  "from": "Note_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "office-bag-home",
+  "from": "Office_Bag_Home_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "paperclip-attach",
+  "from": "Paperclip_Attach_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "phone",
+  "from": "Phone_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "plus",
+  "from": "Plus_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "profile-2",
+  "from": "Profile_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "qr-code",
+  "from": "QR_Code_Icon_UIA_.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "question-mark",
+  "from": "Question_Mark_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "radio-2",
+  "from": "Radio_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "reciept",
+  "from": "Reciept_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "redo-2",
+  "from": "Redo_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "search",
+  "from": "Search_Icons_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "send-submit-success",
+  "from": "Send_Submit_Success_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "setting",
+  "from": "Setting_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "share-2",
+  "from": "Share_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "sheet",
+  "from": "Sheet_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "soap-shampoo",
+  "from": "Soap_Shampoo_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "star-2",
+  "from": "Star_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "store",
+  "from": "Store_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "thump-down",
+  "from": "Thump_Down_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "thump-up",
+  "from": "Thump_UP_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "time",
+  "from": "Time_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "trush",
+  "from": "Trush_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "cloud-2",
+  "from": "UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "vespa",
+  "from": "Vespa_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "video-call-camera",
+  "from": "Video_Call_Camera_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "villa-home",
+  "from": "Villa_Home_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ },
+ {
+  "slug": "wifi-2",
+  "from": "WiFi_Icon_UIA.svg",
+  "zip": 31,
+  "group": "ui"
+ }
+]

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Fails `npm publish` if the tarball would be missing files the CLI needs at runtime.
-import { existsSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -20,14 +20,8 @@ if (missing.length) {
   );
   process.exit(1);
 }
-for (const style of [
-  "linear",
-  "bold",
-  "outline",
-  "twotone",
-  "bulk",
-  "broken",
-]) {
+const styles = Object.keys(JSON.parse(readFileSync(join(root, "dist/catalog.json"), "utf8")).styles);
+for (const style of styles) {
   if (!existsSync(join(root, `dist/data/${style}.json`))) {
     console.error(`\u2716 publish blocked — missing dist/data/${style}.json (the CLI reads icon data from it)`);
     process.exit(1);
@@ -41,5 +35,5 @@ for (const style of [
   }
 }
 console.log(
-  `\u2713 package contents verified (${required.length} core files + 6 style entry points)`,
+  `\u2713 package contents verified (${required.length} core files + ${styles.length} style entry point(s))`,
 );

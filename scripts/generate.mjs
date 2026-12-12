@@ -55,6 +55,11 @@ for (const style of STYLES) {
 
   writeFileSync(join(root, 'src', `${style}.ts`), lines.join('\n') + '\n');
   report.generated[style] = catalog.styles[style].length;
+  if (!catalog.styles[style].length) {
+    // style has no icons yet: keep the (empty) entry point so exports stay stable, but don't advertise it
+    delete catalog.styles[style];
+    delete data[style];
+  }
 }
 
 mkdirSync(join(root, 'src'), { recursive: true });

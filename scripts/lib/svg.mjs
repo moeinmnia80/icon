@@ -16,7 +16,10 @@ export const STYLE_MODE = {
   outline: 'f',
 };
 export const DEFAULT_STROKE = { w: 1.5, c: 'round', j: 'round' };
-const BRAND_COLOR = '#292d32'; // the single ink colour used by the Vuesax set
+// Ink colours of the exported sets: Vuesax core, brand/crypto marks, UI-app set. All become currentColor.
+// (#acacb9 / #6c6d77 / #4d4d4d are the muted second tone of three UI icons; they are flattened to one ink.)
+const INK_COLORS = new Set(['#292d32', '#17191c', '#51526c', '#acacb9', '#6c6d77', '#4d4d4d']);
+const INK_RE = /#292d32|#17191c|#51526c|#acacb9|#6c6d77|#4d4d4d/gi;
 
 // ---------------------------------------------------------------- parsing
 
@@ -170,7 +173,7 @@ const bail = (why) => {
 function color(v) {
   const c = String(v).trim().toLowerCase();
   if (c === 'none' || c === 'transparent') return 'none';
-  if (c === 'currentcolor' || c === BRAND_COLOR || c === '#000' || c === '#000000' || c === 'black') return 'cc';
+  if (c === 'currentcolor' || INK_COLORS.has(c) || c === '#000' || c === '#000000' || c === 'black') return 'cc';
   return bail(`colour ${v}`);
 }
 
@@ -255,9 +258,10 @@ export function normalizeSvg(text, style) {
   if (!STYLES.includes(style)) throw new Error(`unknown style "${style}"`);
   const svg = parseSvg(text);
   const [w, h] = viewBoxOf(svg);
-  // Everything is placed on a square 24-grid; odd sizes (20x20, 16x20) are centred, never scaled.
-  const S = Math.max(24, w, h);
-  const vb = S === 24 && w === 24 && h === 24 ? null : [(-(S - w) / 2), (-(S - h) / 2), S];
+  // Square artwork keeps its own grid (16x16 -> viewBox 0 0 16 16) so it scales to fill `size` like every other
+  // icon. Non-square artwork is centred on a square canvas, never stretched.
+  const S = Math.max(w, h);
+  const vb = w === 24 && h === 24 ? null : w === h ? [0, 0, S] : [0 - (S - w) / 2, 0 - (S - h) / 2, S];
 
   try {
     const clipOk = harmlessClips(svg, w, h);
@@ -294,7 +298,7 @@ export function normalizeSvg(text, style) {
       if (mode !== defaultMode) extra.m = mode;
       if (usesStroke) {
         const sw = parseFloat(ctx.sw);
-        if (ctx.join === 'miter' && parseFloat(ctx.miter) !== 4) bail('custom miterlimit');
+        if (ctx.join === 'miter' && parseFloat(ctx.miter) !== 4) extra.l = parseFloat(ctx.miter);
         if (sw !== DEFAULT_STROKE.w) extra.w = sw;
         if (ctx.cap !== DEFAULT_STROKE.c) extra.c = ctx.cap;
         if (ctx.join !== DEFAULT_STROKE.j) extra.j = ctx.join;
@@ -315,7 +319,7 @@ export function normalizeSvg(text, style) {
     const raw = svg.children
       .map(serializeSafe)
       .join('')
-      .replace(/#292d32/gi, 'currentColor');
+      .replace(INK_RE, 'currentColor');
     return { ok: false, reason: e.message, vb, raw };
   }
 }
